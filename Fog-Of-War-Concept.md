@@ -10,7 +10,7 @@ At that, we can clearly distinguish between 3 different areas in every FOW
 
 ### How it affects the main gameplay? 
 
-In strategy games, certain planning is needed and the surprise factor plays against you, it would be as easy as boring to play League Of Legends knowing where every player is on the map, that means knowing everything about the enemy (where they go, who is he/she probably attacking next, what character are they...), if it happens players will just increase the weapons backup and damage, it would end to a mechanical and monotone gameplay. 
+In strategy games, certain planning is needed and the surprise factor plays against you, it would be as easy as boring to play League Of Legends knowing where every player is on the map, that means knowing everything about the enemy (where they go, who is he/she probably attacking next, what character are they...), if it happens players will just increase the weapons backup and damage, it would end to a mechanical and monotone gameplay. So, as we see, fog of war not just change the tiles that you are not close to, it also hides all the enemies, buildings, items etc. that the player could find.
 
 That is the main reason why fog of war exists, players must be ready for facing any character the best way they can at any moment, that works together with help from other players and these are strategic games! 
 
