@@ -1,4 +1,4 @@
-### Tile-Based FOW
+## Tile-Based FOW
 
 In some cases, games are made using tilesets, that means that the thing drawn will be made up of small squares, each one will have an ID corresponding to the tileset used. 
 
@@ -12,8 +12,8 @@ It may sound easy until this point but have in mind that this way does not remov
  2. We could also change the color depending on the tile's position.
  3. We could generate a tileset with all borders and corners softened and then apply them when they are needed.  
 
-## Advantages 
+### Advantages 
 
-## Drawbacks   
+### Drawbacks   
 
-### Using PNG
+## Using PNG
