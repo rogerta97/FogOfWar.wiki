@@ -13,3 +13,8 @@ At that, we can clearly distinguish between 3 different areas in every FOW
 In strategy games, certain planning is needed and the surprise factor plays against you, it would be as easy as boring to play League Of Legends knowing where every player is on the map, that means knowing everything about the enemy (where they go, who is he/she probably attacking next, what character are they...), if it happens players will just increase the weapons backup and damage, it would end to a mechanical and monotone gameplay. 
 
 That is the main reason why fog of war exists, players must be ready for facing any character the best way they can at any moment, that works together with help from other players and these are strategic games! 
+
+### Are there different types of FOW?
+
+As the core of FOW is to limit the visibility, obviously yes, there are a lot of ways to cut the field of view of a player. Let's say that the designer just wants the black area to be displayed, without any Dim area, it will be also fog of war, or even if he/she just wants Dim area, it will also be keeping the fog of war essence. The main difference is how the programmer can implement FOW but this will be seen on the following lines. To sum up, everything limiting the player's visibility that is directly affecting to the gameplay is considered fog of war. 
+
