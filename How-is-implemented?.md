@@ -4,7 +4,7 @@ In some cases, games are made using tilesets, that means that the thing drawn wi
 
 For implementing that FOW we just have to keep track of what is happening in every tile at every moment of the game, it's normally made with a 2D container of the same dimensions of the map that will be filled with 0, 1 or 2 depending on if it's clear, dim, or black. 
 
-The only thing to do is to know where players are, what is the radius of the FOW and paint that zone. Then, at the time of drawing each tile, we just have to look on what is the number in the FOW container, then do whatever is needed for the game (hide enemies, draw different tiles...).
+The only thing to do is to know where players are, what the radius of the FOW is and paint that zone. Then, at the time of drawing each tile, we just have to look on what is the number in the FOW container, then do whatever is needed for the game (hide enemies, draw different tiles...).
 
 It may sound easy until this point but have in mind that this way does not remove jagged edges (not softened ones), so the algorithm will grow on complexity if we want the tiles to be softer. There are a lot of ways of programming that, once better than others, for example: 
 
@@ -14,6 +14,14 @@ It may sound easy until this point but have in mind that this way does not remov
 
 ### Advantages 
 
-### Drawbacks   
+* Just one container for the FOW need to be created, regardless of what the number of players is. 
+* Adjusting the radius is just changing a parameter, everything will work equally. 
+* The programmer knows exactly what tiles are beeing visited without any extra calculations. (good for hiding stuff) 
 
-## Using PNG
+### Drawbacks
+
+* The jagged edges are not solved.
+* Keep track of what is the frontier for every player at every moment. 
+* ITERATIONS!  
+
+## Using a PNG
