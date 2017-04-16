@@ -18,3 +18,8 @@ That is the main reason why fog of war exists, players must be ready for facing 
 
 As the core of FOW is to limit the visibility, obviously yes, there are a lot of ways to cut the field of view of a player. Let's say that the designer just wants the black area to be displayed, without any Dim area, it will be also fog of war, or even if he/she just wants Dim area, it will also be keeping the fog of war essence. The main difference is how the programmer can implement FOW but this will be seen on the following lines. To sum up, everything limiting the player's visibility that is directly affecting to the gameplay is considered fog of war. 
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/fog_of_war-2.jpg?raw=true)
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/steamworkshop_webupload_previewfile_332927191_preview.jpg?raw=true)
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/amnesia-the-dark-descent-pc-023.gif.jpg?raw=true)
+
+
