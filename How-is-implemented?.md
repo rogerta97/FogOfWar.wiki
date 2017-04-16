@@ -17,6 +17,7 @@ It may sound easy until this point but have in mind that this way does not remov
 * Just one container for the FOW need to be created, regardless of what the number of players is. 
 * Adjusting the radius is just changing a parameter, everything will work equally. 
 * The programmer knows exactly what tiles are beeing visited without any extra calculations. (good for hiding stuff) 
+* Better for lighting effects. 
 
 ### Drawbacks
 
