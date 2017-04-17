@@ -56,10 +56,9 @@ For implementing a gradient to the circle we could modify the texture of the 32x
 ### Advantages 
 
 * Smooth edges are done, there are actually no edges! 
+* Coding it is simpler than the Tile-Based method. 
 
 ### Drawbacks
 
-* The jagged edges are not solved.
-* Keep track of what is the frontier for every player at every moment. 
-* ITERATIONS!  
+* If we want to apply FOW to bigger objects we should change the texture, that mean having a texture for every size of an entity inside the FOW. 
 
