@@ -66,8 +66,9 @@ Once we have the frontier we could modify it for giving it a rounded shape:
 
 After that, we should use an algorithm close to this one in order to modify the FOW container with 2 (visible tiles): 
 
-       for (list<iPoint>::iterator it = new_player.frontier.begin(); it != new_player.frontier.end(); it++)
-			data[(*it).y * App->map->data.width + (*it).x] = dim_clear;	
+     for (list<iPoint>::iterator it = new_player.frontier.begin(); it != new_player.frontier.end(); it++)
+			data[(*it).y * App->map->data.width + (*it).x] = dim_clear;
+	
 
 
   
