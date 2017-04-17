@@ -48,7 +48,15 @@ private:
 
 	uint*					data;                   // Contains the information for printing the fog of war 
 
-At the same time, we should create functions for including player units to `players_on_fog` and `simple_chars` and initialize the data container with '0'.  
+At the same time, we should create functions for including player units to `players_on_fog` and `simple_chars` and initialize the data container with '0'. After the players have been included we can call `Start()`. Everything is called from the main level class so we should create a pointer to this structure `FogOfWar* fog_of_war = nullptr`, it should be initialized following this pattern: 
+
+    fog_of_war = new FogOfWar(); 
+
+	fog_of_war->AddPlayer(player); 
+
+	fog_of_war->Start();
+
+**2. Starting the Fog Of War:** 
 
 
 
