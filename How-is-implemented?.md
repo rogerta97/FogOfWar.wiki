@@ -2,11 +2,21 @@
 
 In some cases, games are made using tilesets, that means that the thing drawn will be made up of small squares, each one will have an ID corresponding to the tileset used. 
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/F5Lzo.png?raw=true)
+
 For implementing that FOW we just have to keep track of what is happening in every tile at every moment of the game, it's normally made with a 2D container of the same dimensions of the map that will be filled with 0, 1 or 2 depending on if it's clear, dim, or black. 
 
 The only thing to do is to know where players are, what the radius of the FOW is and paint that zone. Then, at the time of drawing each tile, we just have to look on what is the number in the FOW container, then do whatever is needed for the game (hide enemies, draw different tiles...).
 
-It may sound easy until this point but have in mind that this way does not remove jagged edges (not softened ones), so the algorithm will grow on complexity if we want the tiles to be softer. There are a lot of ways of programming that, once better than others, for example: 
+It may sound easy until this point but have in mind that this way does not remove jagged edges (not softened ones), so the algorithm will grow on complexity if we want the tiles to be softer, despite all of that it will make a great difference since we do not want that: 
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/lOunb.png?raw=true)
+
+We want this:
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/E0DP3.png?raw=true)
+
+There are a lot of ways of programming that, once better than others, for example: 
 
  1. We could draw different pixel colors depending on where is the player and where the black area starts. 
  2. We could also change the color depending on the tile's position.
