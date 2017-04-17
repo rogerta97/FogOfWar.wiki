@@ -22,7 +22,11 @@ Adding container lists to store the entities and some functions to manage them w
 
 ## Step by Step
 
-1. We start by creating a class called FogOfWar that will be included on the current level:
+--------
+_In this page all the steps to follow for implementing the FOW will be explained, but how is every function working is a personal implementation and can be done in multiple ways, so it will not be explained here, you can check the [code](https://github.com/rogerta97/FogOfWar/tree/master/Motor2D) for viewing the functionality that I personally implemented.._  
+--------
+
+**1. We start by creating a class called FogOfWar that will be included on the current level:**
 
 public:
 
@@ -38,10 +42,11 @@ private:
 
     vector<player_unity>		        players_on_fog;         // Contains the playable character
 
-	list<iPoint>				simple_char_on_fog_pos; // Contains the entities that can hide and appear 
+	list<iPoint>				simple_chars; // Contains the entities that can hide and appear 
 
 	uint*					data;                   // Contains the information for printing the fog of war 
 
+At the same time, we should create functions for including player units to `players_on_fog` and `simple_chars` and initialize the data container with '0'.  
 
 
 
