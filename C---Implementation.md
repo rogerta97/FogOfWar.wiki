@@ -23,7 +23,9 @@ Adding container lists to store the entities and some functions to manage them w
 ## Step by Step
 
 --------
-_In this page all the steps to follow for implementing the FOW will be explained, but how is every function working is a personal implementation and can be done in multiple ways, so it will not be explained here, you can check the [code](https://github.com/rogerta97/FogOfWar/tree/master/Motor2D) for viewing the functionality that I personally implemented.._  
+
+_In this page all the steps to follow for implementing the FOW will be explained, but how is every function working is a personal implementation and can be done in multiple ways, so it will not be explained here, you can check the [code](https://github.com/rogerta97/FogOfWar/tree/master/Motor2D) for viewing the functionality that I personally implemented._ 
+ 
 --------
 
 **1. We start by creating a class called FogOfWar that will be included on the current level:**
