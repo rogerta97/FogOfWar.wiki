@@ -27,11 +27,31 @@ It may sound easy until this point but have in mind that this way does not remov
 
 ## Using a PNG
 
-This method consists of using a png with a circle on it, the area of that circle will be the FOW, let's see the process more detailed: 
+-----------
 
-At the first moment, we have the map drawn like normally, the first thing to do is to draw a big surface that covers all the map. 
+_This documentation explains theoretically how this method is implemented since it is just an alternative and it is not the one beeing used in the solution archive, the theory is based on the documentation linked below. Visit [this link](http://stackoverflow.com/questions/13654753/sdl-drawing-negative-circles-fog-of-war) to get a more detailed explanation on that method and some code examples._   
 
-_This documentation explains theoretically how this method is implemented since this is just an alternative and it's not the one beeing used in the solution archive. Visit [this link](http://stackoverflow.com/questions/13654753/sdl-drawing-negative-circles-fog-of-war) to get a more detailed explanation on that method and some code examples._    
+-----------
+
+This method consists of using a png with a circle on it, the area of that circle will be the field of view that the FOW has, let's see the process more detailed: 
+
+Before starting with the implementation we must have the map drawn, it does not care how it is drawn (using an image or tilesets). This is how the program should look at the beginning.
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/UhpUh.png?raw=true)
+
+The first thing to do is to draw a big surface overlapping with the map, if we do it correctly we should see the screen with the color of the rectangle you just have drawn and nothing else. After that we should create a 32x32 circle like the one below, it is important to keep in mind the color of the outer part of the circle, it has to be the same than the rectangle overlapping the map. 
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Xkxt3.png?raw=true)
+
+The next thing to do is to iterate within the circle surface in order to update the alpha of the surface below, after that, we should have the character displayed inside of the circle, being the background the current map loaded, changing the variable of `KeepFogRemoved` to true will keep the area that the player has visited displayed:
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/FhbYT.png?raw=true)
+
+Some validations could be done for making sure we do not write out of our circle buffer. Once we are here, the only thing lasting is to have the 3 different FOW states (clear, dim and black) implemented. To do this, we have to keep the SDL_Rect of where I have been in the FOW, if the alpha is lower than a certain value we should keep that value. 
+
+For implementing a gradient to the circle we could modify the texture of the 32x32 bit circle and this would be in off, another way to make it is to change the opacity of each pixel depending on the position. This should be the result   
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/jkxS5.png?raw=true)
 
 ### Advantages 
 
