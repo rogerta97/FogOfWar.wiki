@@ -58,7 +58,16 @@ At the same time, we should create functions for including player units to `play
 
 **2. Starting the Fog Of War:** 
 
+The first thing that it has to do is to get the position of every player that is on the FOW and make BFS out of its position until a certain limit, all the tiles visited will be the ones painted in the map but for being more optimal we will just keep the frontier of every player. 
 
+Once we have the frontier we could modify it for giving it a rounded shape: 
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/DeletePicks.png)
+
+After that, we should use an algorithm close to this one in order to modify the FOW container with 2 (visible tiles): 
+
+       for (list<iPoint>::iterator it = new_player.frontier.begin(); it != new_player.frontier.end(); it++)
+			data[(*it).y * App->map->data.width + (*it).x] = dim_clear;	
 
 
   
