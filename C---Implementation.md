@@ -13,10 +13,10 @@ The code will be based on the BFS method at the beginning for finding the tiles 
 * ******Fog Of War Unity:****** is needed to keep track of some data of the players that are inside of the fog of war, for example, what is its frontier or what is its current position, luckily there is no need to store a pointer to the player entity, keeping track of its position will be enough.
 
         struct player_unity
-{
+
 	list<iPoint>	frontier 
 	iPoint			player_pos 
-}
+
 
 Adding container lists to store the entities and some functions to manage them will be enough for having the pillars of the algorithm. Moreover, in this method, there are 2 different basic types of entities created, `player` and `simple_character`, the first one are those that the player can move with the keyboard while the others are considered enemies and will hide if the player is not near.  
 
@@ -42,11 +42,11 @@ public:
 
 private:
 
-    vector<player_unity>		        players_on_fog;         // Contains the playable character
+    vector<player_unity>    players_on_fog;         // Contains the playable character
 
-	list<iPoint>				simple_chars; // Contains the entities that can hide and appear 
+	list<iPoint>	    simple_chars;           // Contains the entities that can hide and appear 
 
-	uint*					data;                   // Contains the information for printing the fog of war 
+	uint*		    data;                   // Contains the information for printing the fog of war 
 
 At the same time, we should create functions for including player units to `players_on_fog` and `simple_chars` and initialize the data container with '0'. After the players have been included we can call `Start()`. Everything is called from the main level class so we should create a pointer to this structure `FogOfWar* fog_of_war = nullptr`, it should be initialized following this pattern: 
 
@@ -55,6 +55,8 @@ At the same time, we should create functions for including player units to `play
 	fog_of_war->AddPlayer(player); 
 
 	fog_of_war->Start();
+
+The only difference between `players_on_fog` and `simple_chars` is that the first one contains characters that can move, the other one just contain simple entities that will be drawn or not depending on the position of the players. 
 
 **2. Starting the Fog Of War:** 
 
