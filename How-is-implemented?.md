@@ -26,3 +26,20 @@ It may sound easy until this point but have in mind that this way does not remov
 * ITERATIONS!  
 
 ## Using a PNG
+
+This method consists of using a png with a circle on it, the area of that circle will be the FOW, let's see the process more detailed: 
+
+At the first moment, we have the map drawn like normally, the first thing to do is to draw a big surface that covers all the map. 
+
+_This documentation explains theoretically how this method is implemented since this is just an alternative and it's not the one beeing used in the solution archive. Visit [this link](http://stackoverflow.com/questions/13654753/sdl-drawing-negative-circles-fog-of-war) to get a more detailed explanation on that method and some code examples._    
+
+### Advantages 
+
+* Smooth edges are done, there are actually no edges! 
+
+### Drawbacks
+
+* The jagged edges are not solved.
+* Keep track of what is the frontier for every player at every moment. 
+* ITERATIONS!  
+
