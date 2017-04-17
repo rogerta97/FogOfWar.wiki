@@ -13,10 +13,8 @@ The code will be based on the BFS method at the beginning for finding the tiles 
 * ******Fog Of War Unity:****** is needed to keep track of some data of the players that are inside of the fog of war, for example, what is its frontier or what is its current position, luckily there is no need to store a pointer to the player entity, keeping track of its position will be enough.
 
         struct player_unity
-
 	list<iPoint>	frontier 
-	iPoint			player_pos 
-
+	iPoint	        player_pos        
 
 Adding container lists to store the entities and some functions to manage them will be enough for having the pillars of the algorithm. Moreover, in this method, there are 2 different basic types of entities created, `player` and `simple_character`, the first one are those that the player can move with the keyboard while the others are considered enemies and will hide if the player is not near.  
 
