@@ -90,9 +90,11 @@ In my personal case I made BFS from the player position until a certain radius, 
 In this step, we will fill the frontier, think on that when we have the frontier filled we will have all the points that the character is currently visiting. Those will be the points that will need to be moved in case that the character moves too so we can store them in the vector of `current_points` of the `player_unit` structure. I check from every tile of the frontier and I save the tiles on the right until another point of the frontier is found, in this way the algorithm works for every shape that has two points on the same 'y' height (triangles, rectangles, circles...).
 
 -------
+
 If we are doing it correctly in this moment we should have the frontier with the shape you decided to all filled with visible tiles, it should look like this:
 
 ![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Frontier_fill.png?raw=true)
+
 -------
 
 ### TODO 4 
@@ -106,6 +108,8 @@ If you did it well, you should have the Fog Of War already working in your progr
 Now we must focus on other characters in order to print them or not. Make a function `ManageCharacters()` that checks if a simple character is visible or not, then modify the whatever needed for this action beeing able to happen. 
 
 IMPORTANT: The visibility of the characters must not be managed from the FogOfWar class, the optimal way to do that would be just to change the bool variable inside the `simple_player_unity` and let the Entities Manager do the rest of the work. 
+
+----------
 
 You already have Fog Of War working in your program! But we could do some improvements... Go to optional improvements if you want to add soft edges to your system!  
  
