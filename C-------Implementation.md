@@ -53,7 +53,9 @@ This is what the program will have to do every iteration, we should have an id f
 
 ![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Fog_Moved_logic.jpg?raw=true)   
 
-But this is not the only thing that Fog Of War can do, it would be capable of hiding stuff when the player is not near. I would simply recommend to keep a boolean variable related to the player and change it to 'true' or 'false' for knowing if it will have to be printed or not. 
+**Dont forget updating the characters visibility**
+
+Hidding terrain is not the only thing that Fog Of War can do, it would be capable of hiding stuff when the player is not near. I would simply recommend to keep a boolean variable related to the player and change it to 'true' or 'false' for knowing if it will have to be printed or not. 
 
 ## Code Implementation Exercice
 
