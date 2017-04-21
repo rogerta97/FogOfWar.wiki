@@ -61,13 +61,13 @@ Hidding terrain is not the only thing that Fog Of War can do, it would be capabl
 
 This is an exercise for loosing the fear to implement it in your games:) Mind that this is a base code of the Fog Of War and it will need to be adapted to your game. 
 
-### TODO 1 
+### TODO 1 - Adapt `Draw()` function
 
 Before starting with the implementation we should need to adapt the 'draw()' function if 'j1Map' in order to have in count what is in the Fog of War array, in my case it will not print if the id of the Fog Of War data is 0, if it is 1 it will print an opaque rectangle above, and it will behave like normally if it is 2. 
 
 If we have in count the enum created on FogOfWar.h instead of a 2 it will behave normally with 40, that is because after we will need to soft the edges. 
 
-### TODO 2
+### TODO 2 --- Get Shapes as Frontiers
 
 We have a player_unit for the fog of war that contains: 
 
@@ -85,7 +85,7 @@ In my personal case I made BFS from the player position until a certain radius, 
 
 ![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/DeletePicks.png?raw=true)
 
-### TODO 3 
+### TODO 3 --- Fill frontiers 
 
 In this step, we will fill the frontier, think on that when we have the frontier filled we will have all the points that the character is currently visiting. Those will be the points that will need to be moved in case that the character moves too so we can store them in the vector of `current_points` of the `player_unit` structure. I check from every tile of the frontier and I save the tiles on the right until another point of the frontier is found, in this way the algorithm works for every shape that has two points on the same 'y' height (triangles, rectangles, circles...).
 
@@ -97,31 +97,18 @@ If we are doing it correctly in this moment we should have the frontier with the
 
 -------
 
-### TODO 4 
+### TODO 4 --- Move the frontier
 
 Now we will have to move the field of view of the Fog of War, the hard part of it is to actually know what are the tiles that you were visiting in the previous position and you are not visiting now, those tiles will be the ones that need to have an opaque rectangle on top. Remember that you don't just have to move each point of the `current_points` property, you also have to update the Fog Of War Data. 
 
 If you did it well, you should have the Fog Of War already working in your program, with player beeing able to move and the system being able to hide terrains or print them darker. 
 
-### TODO 5 
+### TODO 5 --- Update the players
 
 Now we must focus on other characters in order to print them or not. Make a function `ManageCharacters()` that checks if a simple character is visible or not, then modify the whatever needed for this action beeing able to happen. 
 
-IMPORTANT: The visibility of the characters must not be managed from the FogOfWar class, the optimal way to do that would be just to change the bool variable inside the `simple_player_unity` and let the Entities Manager do the rest of the work. 
+IMPORTANT: The visibility of the characters must not be managed by the FogOfWar class, the optimal way to do that would be just to change the bool variable inside the `simple_player_unity` and let the Entities Manager do the rest of the work. 
 
 ----------
 
 You already have Fog Of War working in your program! But we could do some improvements... Go to optional improvements if you want to add soft edges to your system!  
- 
-
-
- 
- 
-
-
-
-
-
-
-  
-
