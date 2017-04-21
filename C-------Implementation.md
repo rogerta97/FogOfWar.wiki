@@ -34,18 +34,6 @@ We start from the simple base code where we have a map drawn by tilesets and a s
 
 NOTE: The only thing that makes the tiles be visible or not is the id of the data of the Fog Of War. When we talk about "set" or "fill" we mean modifying the id in order to be printed in a way or in another. 
 
-**0. From Where Do I Start?**
-
-We have a player_unit for the fog of war that contains: 
-
-list<iPoint>	frontier; 
-
-	list<iPoint>	current_points; 
-
-	iPoint			player_pos; 
-	int				id = -1; 
-
- Our objective is to fill all of this data before starting with the core of the Fog Of War. 
 
 **1. Setting frontiers**
 
@@ -64,6 +52,55 @@ Once we have the frontier of the player stored somewhere it is time to fill it! 
 This is what the program will have to do every iteration, we should have an id for every part of the Fog Of War tileset, when the player moves we should identify somehow what is the direction that the player is taking and move the current points of the corresponding player. Apart from that, if some point on the map stops beeing inside the current field of view of the player we should draw an opaque texture on top of the tile in order to make it darker, it should be something like that: 
 
 ![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Fog_Moved_logic.jpg?raw=true)   
+
+But this is not the only thing that Fog Of War can do, it would be capable of hiding stuff when the player is not near. I would simply recommend to keep a boolean variable related to the player and change it to 'true' or 'false' for knowing if it will have to be printed or not. 
+
+## Code Implementation Exercice
+
+This is an exercise for loosing the fear to implement it in your games:) Mind that this is a base code of the Fog Of War and it will need to be adapted to your game. 
+
+### TODO 1 
+
+Before starting with the implementation we should need to adapt the 'draw()' function if 'j1Map' in order to have in count what is in the Fog of War array, in my case it will not print if the id of the Fog Of War data is 0, if it is 1 it will print an opaque rectangle above, and it will behave like normally if it is 2. 
+
+If we have in count the enum created on FogOfWar.h instead of a 2 it will behave normally with 40, that is because after we will need to soft the edges. 
+
+### TODO 2
+
+We have a player_unit for the fog of war that contains: 
+
+        list<iPoint>	frontier; 
+
+	list<iPoint>	current_points; 
+
+	iPoint	        player_pos; 
+
+	int		id; 
+
+Our objective is to fill all of this data before starting with the core of the Fog Of War, it needs to be set before the system starts to update. the function for creating the player_unit and adding it to the list is already created and 'player_pos' and 'id' are already set, so: Fill the frontier list with points forming a closed frontier. 
+
+In my personal case I made BFS from the player position until a certain radius, once there I just return the frontier and I use this technique for making the rounded shape: 
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/DeletePicks.png?raw=true)
+
+### TODO 3 
+
+In this step, we will fill the frontier, think on that when we have the frontier filled we will have all the points that the character is currently visiting. Those will be the points that will need to be moved in case that the character moves too so we can store them in the vector of 'current_points' of the 'player_unit'. 
+
+-------
+If we are doing it correctly in this moment we should have the frontier with the shape you decided to do and this frontier will be filled. 
+
+
+-------
+
+### TODO 4 
+
+
+ 
+
+  
+
+
 
  
  
