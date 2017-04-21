@@ -51,13 +51,19 @@ list<iPoint>	frontier;
 
 The first thing we have to do is to know where is this player inside the map. Once we know that, we should create a function that set some points as a frontier, it needs to be a closed frontier.The points that form part of the frontier and the visible area can be stored in a container and then modify the value of the fog of war data, but they can also modify the data instantly. In this documentation, we will use the shape of a circle but any shape should work too. Summing up, we must look for that: 
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Frontier_logic.jpg?raw=true)
+
 **2. Filling the frontier**
 
 Once we have the frontier of the player stored somewhere it is time to fill it! In my case, I check from every tile of the frontier and I save the tiles on the right until another point of the frontier is found, in this way the algorithm works for every shape that has two points on the same 'y' height (triangles, rectangles, circles...). After that this should be the result: 
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Fog_of_war_filled_logic.jpg?raw=true)
+
 **3. Make the Update**
 
-This is what the program will have to do every iteration, we should have an id for every part of the Fog Of War tileset,  
+This is what the program will have to do every iteration, we should have an id for every part of the Fog Of War tileset, when the player moves we should identify somehow what is the direction that the player is taking and move the current points of the corresponding player. Apart from that, if some point on the map stops beeing inside the current field of view of the player we should draw an opaque texture on top of the tile in order to make it darker, it should be something like that: 
+
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Fog_Moved_logic.jpg?raw=true)   
 
  
  
