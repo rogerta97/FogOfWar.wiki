@@ -1,4 +1,4 @@
-Fog Of War is a term used in video games to describe areas that are visible or not to the player. The clearest example is seen in this picture: 
+Fog Of War concept refers to enemy units, and often terrain, being hidden from the player; this is lifted once the area is explored, but the information is often fully or partially re-hidden whenever the player does not have a unit in that area: 
 
 ![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Fogofwar_parts.jpg?raw=true)
 
