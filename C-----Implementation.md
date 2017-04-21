@@ -16,11 +16,11 @@ The code will be based on the BFS method at the beginning for finding the tiles 
 	list<iPoint>	frontier 
 	iPoint	        player_pos        
 
-* ******Algorithm:******: obviously the core algorithm for making the Fog Of War happen. 
+* **Algorithm:**: obviously the core algorithm for making the Fog Of War happen. 
 
 Adding container lists to store the entities and some functions to manage them will be enough for having the pillars of the algorithm. Moreover, in this method, there are 2 different basic types of entities created, `player` and `simple_character`, the first one are those that the player can move with the keyboard while the others are considered enemies and will hide if the player is not near.  
 
-#Implementation
+# Implementation
 
 --------
 
