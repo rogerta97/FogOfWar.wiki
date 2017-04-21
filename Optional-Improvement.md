@@ -10,7 +10,7 @@ Right now we have the Fog Of War fully implemented, we have the struct `player_u
 
 The way to do it is iterating through the frontier of the player and checking what are its neighbor tiles, but make it orderly. First, we will check for left and right since they will never overlap. The way of making checkings will be accessing to the Fog Of War data container through `Get()` function:  
 
-  if (Get((*it).x - 1, (*it).y) == dim_middle) && Get((*it).x, (*it).y) == dim_clear)); // It means it is on the left
+        if (Get((*it).x - 1, (*it).y) == dim_middle) && Get((*it).x, (*it).y) == dim_clear)); 
 
 Once we made that checking for left and right we should obtain this: 
 
@@ -26,5 +26,12 @@ NOTE: We should not iterate again, we should check what is in the tile before se
 
 This should be the result:  
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Softened_inner_coners_done.jpg?raw=true)
 
+The only thing lasting are those little corners on the inner part of the frontier. I would suggest checking further every time you find a corner! This should be the final result: 
 
+![](https://github.com/rogerta97/FogOfWar/blob/master/Wiki%20images/Jagged_finished.jpg?raw=true)
+
+### TODO 7 --- (Optional) Remove the dark jagged edges
+
+The way of proceeding is the same as the previous one, the only extra think that we should take in account is whether the tile that you are fading in is from the mid area or from the clear area, in the first case you should print the map, then an opaque layer, and then the black gradient, while in the second case you print the black gradient directly after printing the map.   
